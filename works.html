@@ -1,10 +1,13 @@
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>الأعمال</title>
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/works.js" defer></script>
+
+  <!-- DataTables CSS (يمكن تركها هنا في الـ head) -->
+  <link rel="stylesheet" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
 </head>
 <body>
   <header>
@@ -35,11 +38,19 @@
       <button class="work-btn" data-index="9">العمل 10</button>
     </div>
 
+    <!-- هنا يظهر الجدول -->
     <div id="result" class="result"></div>
   </main>
 
   <footer>
     <p>© 2025</p>
   </footer>
+
+  <!-- jQuery ثم DataTables ثم ملفك works.js -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
+
+  <!-- ملفك: تأكد أن المسار صحيح (js/works.js) -->
+  <script src="js/works.js"></script>
 </body>
 </html>
