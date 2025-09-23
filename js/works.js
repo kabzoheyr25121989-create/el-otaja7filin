@@ -19,7 +19,7 @@ const PASSWORDS = [
 ];
 
 // Replace with your published CSV URL (must be shared/published so it's publicly readable)
-const SHEET_CSV_URL = "PUT_YOUR_SHEET_CSV_EXPORT_URL_HERE";
+const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQG9LWkSFtYssFJpKos9Dgmj9lCX_Tf3IbwEwXrvhZ4p_ViRI3kZEuNakg0XywJAKvItu6h5TjpqM7J/pub?gid=0&single=true&output=csv";
 
 // mapping: for button index i, use columns mapping[i] = [colA_index, colB_index]
 const mapping = [
@@ -41,7 +41,7 @@ function parseCSV(text) {
 }
 
 async function fetchSheetData(){
-  if(!SHEET_CSV_URL || SHEET_CSV_URL.includes("PUT_YOUR")) {
+  if(!SHEET_CSV_URL || SHEET_CSV_URL.includes("https://docs.google.com/spreadsheets/d/e/2PACX-1vQG9LWkSFtYssFJpKos9Dgmj9lCX_Tf3IbwEwXrvhZ4p_ViRI3kZEuNakg0XywJAKvItu6h5TjpqM7J/pub?gid=0&single=true&output=csv")) {
     throw new Error("Please set SHEET_CSV_URL in js/works.js to your sheet CSV export URL.");
   }
   const res = await fetch(SHEET_CSV_URL);
